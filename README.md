@@ -1,31 +1,48 @@
-## Hi everyone! I'm Levi Gomes.
-I'm currently studying Software Engineering.
-My journey with development began in 2022, when I started coming up with ideas for solutions to real-world problems. I realized that many of these solutions could be built through software development. From that moment on, I dove headfirst into this exciting journey.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="Levi Gomes, software engineer at Shema OBT in Fortaleza. Web platforms for oral Bible translation." src="assets/banner-light.svg" width="100%"></picture>
 
-<!-- ![Levis github stats](https://github-readme-stats.vercel.app/api?username=levigtri) -->
+**Software Engineer at [Shema — Oral Bible Translation](https://github.com/shemaobt) (YWAM Kansas City)** · Software Engineering student · Fortaleza, Ceará, Brazil
 
-### Currently, I've worked on:
+I build the web platforms behind the Oral Bible Translation Lab: the tools the team uses to follow translation projects around the world, request resources for them, and control who sees what. I work across the stack, from the FastAPI backend to the React screens, and treat accessibility and end-to-end testing as part of the job.
 
-- 👨‍💻 DevOps, CI/CD, and Pipelines – I've gained hands-on experience with automating software delivery processes, implementing continuous integration and deployment workflows to improve development efficiency and reliability.
+## Now — Shema OBT
 
-- 🚀 Fullstack Development Specialization – I'm currently specializing in fullstack development through an intensive bootcamp, where I'm sharpening my skills in both front-end and back-end technologies. By working on real-world projects and following industry best practices, I'm preparing to become a well-rounded developer capable of tackling challenges across the entire tech stack.
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [project-management-ecosystem](https://github.com/shemaobt/project-management-ecosystem) | Hub for the lab's translation projects: world atlas, project records, team health check-ins, prayer wall and notifications | React, TypeScript |
+| [shema-api](https://github.com/shemaobt/shema-api) | Shared backend. I designed its Shema module: role- and region-scoped access, sensitive-country redaction, notifications, audit log, export and import | Python, FastAPI, PostgreSQL |
+| [resource-request-form](https://github.com/shemaobt/resource-request-form) | Resource request form for the YWAM Resource Circle: multi-part application, budget with live totals, review and scoring | React, TypeScript |
+| [tripod-console](https://github.com/shemaobt/tripod-console) | Admin console for the platform: users, organizations, projects, roles and the Journey Builder | React, TypeScript |
 
-### 🛠️ Technologies & Tools
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=fff)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-<!-- ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react) -->
-<!-- ![React Native](https://img.shields.io/badge/-React%20Native-20232a?style=flat-square&logo=react) -->
-<!-- ![NodeJS](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js) -->
-<!-- ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=fff) -->
+Along the way:
 
-### Let's connect:
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/levigomess)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:levigft@gmail.com)
+- **Accessibility:** WCAG 2.2 AA and Apple HIG passes, checked with a real screen reader (Orca), dark themes measured for contrast
+- **Testing:** end-to-end QA rounds of 800+ Playwright cases, plus pytest and Vitest suites
+- **Delivery:** Docker, nginx and Cloud Run deploys, lint and type-check CI on every PR
+- **Bilingual products:** every screen in Portuguese and English
 
-<!---
-levigtri/levigtri is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Before
+
+**FUNCAP research scholarship — DevOps** · Chief Scientist of Digital Transformation program · May 2024 – Dec 2025
+
+DevOps on the *Ceará Sem Fome* and *Ceará Data Observatory* projects. Containerized applications with Docker, built GitLab CI/CD pipelines, organized the job workflows and added API tests to the pipeline. Ran a case study on LLMs and vibe coding for the integration with the Gov.br API catalog: how much current models speed up repetitive work, and how much the person writing the prompt still needs to know to get the expected result. Moved into fullstack work to take on the project's web demands.
+
+*Docker, GitLab CI/CD, AWS EC2, Linux, React, WordPress, SQL*
+
+## Stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/levigomess)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:levigft@gmail.com)
