@@ -17,9 +17,9 @@ I build the web platforms behind the Oral Bible Translation Lab: the tools the t
 
 **FUNCAP research scholarship — DevOps** · Chief Scientist of Digital Transformation program · May 2024 – Dec 2025
 
-DevOps on the *Ceará Sem Fome* and *Ceará Data Observatory* projects. Containerized applications with Docker, built GitLab CI/CD pipelines, organized the job workflows and added API tests to the pipeline. Ran a case study on LLMs and vibe coding for the integration with the Gov.br API catalog: how much current models speed up repetitive work, and how much the person writing the prompt still needs to know to get the expected result. Moved into fullstack work to take on the project's web demands.
+DevOps on the *Ceará Sem Fome* and *Ceará Data Observatory* projects. Containerized applications with Docker, built GitLab CI/CD pipelines, organized the job workflows and added API tests to the pipeline. Ran a case study on LLMs and vibe coding for the integration with the Gov.br API catalog: how much current models speed up repetitive work, and how much the person writing the prompt still needs to know to get the expected result. Helped prepare a [workshop on interoperability](https://github.com/joaomarceloalencar/oficinas-cientista-chefe) for Ceará government agencies, on data exchange over X-Road: security servers, publishing a service backed by PostgreSQL and consuming it with client certificates. Moved into fullstack work to take on the project's web demands.
 
-*Docker, GitLab CI/CD, AWS EC2, Linux, React, WordPress, SQL*
+*Docker, GitLab CI/CD, AWS EC2, Linux, X-Road, React, WordPress, SQL*
 
 ## Recognition
 
