@@ -13,13 +13,6 @@ I build the web platforms behind the Oral Bible Translation Lab: the tools the t
 | [resource-request-form](https://github.com/shemaobt/resource-request-form) | Resource request form for the YWAM Resource Circle: multi-part application, budget with live totals, review and scoring | React, TypeScript |
 | [tripod-console](https://github.com/shemaobt/tripod-console) | Admin console for the platform: users, organizations, projects, roles and the Journey Builder | React, TypeScript |
 
-Along the way:
-
-- **Accessibility:** WCAG 2.2 AA and Apple HIG passes, checked with a real screen reader (Orca), dark themes measured for contrast
-- **Testing:** end-to-end QA rounds of 800+ Playwright cases, plus pytest and Vitest suites
-- **Delivery:** Docker, nginx and Cloud Run deploys, lint and type-check CI on every PR
-- **Bilingual products:** every screen in Portuguese and English
-
 ## Before
 
 **FUNCAP research scholarship — DevOps** · Chief Scientist of Digital Transformation program · May 2024 – Dec 2025
@@ -27,6 +20,11 @@ Along the way:
 DevOps on the *Ceará Sem Fome* and *Ceará Data Observatory* projects. Containerized applications with Docker, built GitLab CI/CD pipelines, organized the job workflows and added API tests to the pipeline. Ran a case study on LLMs and vibe coding for the integration with the Gov.br API catalog: how much current models speed up repetitive work, and how much the person writing the prompt still needs to know to get the expected result. Moved into fullstack work to take on the project's web demands.
 
 *Docker, GitLab CI/CD, AWS EC2, Linux, React, WordPress, SQL*
+
+## Recognition
+
+**2nd place, AWS DeepRacer national final** · CSBC 2024, Brasília
+First national edition of the competition, among 150 participants.
 
 ## Stack
 
